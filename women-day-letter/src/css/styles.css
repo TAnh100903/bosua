@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #fae1dd;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+}
+
+.wrapperLetterForm {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+}
+
+.boxLetter {
+    width: 600px;
+    height: 350px;
+    background-color: #FFEBEB;
+    border-radius: 20px;
+    z-index: 100;
+    padding: 20px 15px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.textLetter {
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    user-select: none;
+}
+
+.textLetter h2 {
+    font-size: 30px;
+    font-family: 'Dancing Script', cursive;
+}
+
+.textLetter .contentLetter {
+    font-size: 19px;
+    text-align: center;
+    padding: 0px 30px;
+    margin-top: 10px;
+    font-family: 'Dancing Script', cursive;
+}
+
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/your-background-image.jpg'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    z-index: -1; /* Ensure the image is behind other content */
+}
+
+.fa-xmark {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 25px;
+}
+
+.show {
+    display: block;
+}
